@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GyanGuru AI Learning Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- GitHub Link -->
+<div class="github-link">
+    <a href="https://github.com/MonikaB5/CoreAI.git" target="_blank">
+        <i class="fab fa-github"></i> View on GitHub
+    </a>
+</div>
+    <div class="container">
+        <h1>🚀 GyanGuru AI Learning Assistant</h1>
+        <p class="subtitle">Master-level ML Tutor</p>
+
+        <!-- Input Section -->
+        <div class="input-section">
+            <input type="text" id="topic" placeholder="Enter topic (e.g., Machine Learning)">
+            
+            <select id="level">
+                <option value="Beginner">Beginner</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Advanced">Advanced</option>
+            </select>
+
+            <select id="mode">
+                <option value="text">Text</option>
+                <option value="code">Python Code</option>
+                <option value="audio">Audio Lesson</option>
+            </select>
+
+            <button onclick="generateContent()">Generate Content</button>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="loading" style="display:none;">
+            ⏳ Generating AI Response...
+        </div>
+
+        <!-- Output Section -->
+        <div class="output-container">
+            <h3>📘 AI Output</h3>
+            <div id="output"></div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
